@@ -202,3 +202,13 @@ Open **Display settings** in the upper right and choose **简体中文** or **En
 ## License
 
 The original StateWeaver code and materials are licensed under Creative Commons Attribution-NonCommercial 4.0 International. Third-party components are governed by their respective licenses. [License text](LICENSE) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=ghost233lism%2Fstateweaver&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ghost233lism/stateweaver&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ghost233lism/stateweaver&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ghost233lism/stateweaver&type=date&legend=top-left" />
+ </picture>
+</a>
